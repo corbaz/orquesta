@@ -1,7 +1,8 @@
 ---
-description: "Reglas para archivos JavaScript. Se aplica al crear o modificar archivos .js. Cubre ES6+, módulos, convenciones de naming, manejo de errores."
-applyTo: "**/*.js"
+description: 'Reglas para archivos JavaScript. Se aplica al crear o modificar archivos .js. Cubre ES6+, módulos, convenciones de naming, manejo de errores.'
+applyTo: '**/*.js'
 ---
+
 # JavaScript Guidelines
 
 - Usar `const` por defecto, `let` solo si se reasigna. Nunca `var`

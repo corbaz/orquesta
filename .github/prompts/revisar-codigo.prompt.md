@@ -1,8 +1,9 @@
 ---
-description: "Revisión de código según las reglas del proyecto. Usar para hacer code review de archivos HTML, CSS o JS."
-agent: "agent"
-argument-hint: "Pegá el código o indicá el archivo a revisar..."
+description: 'Revisión de código según las reglas del proyecto. Usar para hacer code review de archivos HTML, CSS o JS.'
+agent: 'agent'
+argument-hint: 'Pegá el código o indicá el archivo a revisar...'
 ---
+
 Revisá el código proporcionado según las convenciones de [PROJECT.md](../../PROJECT.md).
 
 ## Qué revisar
@@ -15,6 +16,7 @@ Revisá el código proporcionado según las convenciones de [PROJECT.md](../../P
 ## Formato de respuesta
 
 Para cada problema encontrado:
+
 - **Archivo y línea** donde está el problema
 - **Problema**: qué está mal y por qué
 - **Solución**: el código corregido

@@ -27,6 +27,7 @@ orquesta/
 ## Code Style
 
 ### HTML
+
 - HTML5 semántico: usar `<header>`, `<main>`, `<section>`, `<article>`, `<footer>`
 - Idioma: `lang="es"`
 - Indentación: 2 espacios
@@ -35,14 +36,16 @@ orquesta/
 - Accesibilidad: roles ARIA cuando sea necesario
 
 ### CSS
+
 - Custom properties (variables) en `:root` para colores, tipografía, espaciado
-- Metodología: BEM (Block__Element--Modifier) para nombrar clases
+- Metodología: BEM (Block\_\_Element--Modifier) para nombrar clases
 - Mobile-first: media queries de menor a mayor
 - No usar `!important` salvo casos excepcionales
 - Indentación: 2 espacios
 - Ordenar propiedades: posicionamiento → display → box model → tipografía → visual → otros
 
 ### JavaScript
+
 - ES6+: `const`/`let` (nunca `var`), arrow functions, template literals, destructuring
 - Módulos ES: `import`/`export`
 - Funciones pequeñas y puras cuando sea posible

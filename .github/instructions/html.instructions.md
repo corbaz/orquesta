@@ -1,7 +1,8 @@
 ---
-description: "Reglas para archivos HTML. Se aplica al crear o modificar archivos .html. Cubre semántica, accesibilidad, estructura y buenas prácticas."
-applyTo: "**/*.html"
+description: 'Reglas para archivos HTML. Se aplica al crear o modificar archivos .html. Cubre semántica, accesibilidad, estructura y buenas prácticas.'
+applyTo: '**/*.html'
 ---
+
 # HTML Guidelines
 
 - Usar HTML5 semántico: `<header>`, `<nav>`, `<main>`, `<section>`, `<article>`, `<aside>`, `<footer>`

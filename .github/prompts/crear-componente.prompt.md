@@ -1,8 +1,9 @@
 ---
-description: "Genera un componente web con HTML semántico, CSS con BEM y JS modular. Usar cuando se necesite crear un nuevo componente desde cero."
-agent: "agent"
-argument-hint: "Describí el componente que querés crear..."
+description: 'Genera un componente web con HTML semántico, CSS con BEM y JS modular. Usar cuando se necesite crear un nuevo componente desde cero.'
+agent: 'agent'
+argument-hint: 'Describí el componente que querés crear...'
 ---
+
 Generá un componente web basado en la descripción del usuario.
 
 ## Reglas
@@ -22,6 +23,7 @@ Generá un componente web basado en la descripción del usuario.
 ## Ejemplo
 
 Si el usuario pide "un card de producto", generá:
+
 - HTML: `<article class="product-card">...</article>`
 - CSS: `.product-card { } .product-card__title { } .product-card__price { }`
 - JS: solo si el componente tiene interactividad
